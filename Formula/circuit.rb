@@ -1,16 +1,16 @@
 class Circuit < Formula
   desc "Plant intent, get relevant work back"
   homepage "https://github.com/mmadhugiri/circuit-dist"
-  version "0.1.0"
+  version "0.1.1"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/mmadhugiri/circuit-dist/releases/download/v0.1.0/circuit-darwin-arm64"
-      sha256 "6b32107a0f0df8a03dba3fe27b5c94dbb56e7b2dc3041aa245b834d6734155e3"
+      url "https://github.com/mmadhugiri/circuit-dist/releases/download/v0.1.1/circuit-darwin-arm64"
+      sha256 "608bccaaa9c96bb3e84b1dee5a163ba0f1f3606cc32850c8ba3a60fb1393d68f"
     else
-      url "https://github.com/mmadhugiri/circuit-dist/releases/download/v0.1.0/circuit-darwin-amd64"
-      sha256 "6c0c03251d80910771a685b9d7737afbe6132b00ca601c519756f39c551491a3"
+      url "https://github.com/mmadhugiri/circuit-dist/releases/download/v0.1.1/circuit-darwin-amd64"
+      sha256 "7957796263cdda55e6504db8ef241f5b727002d793c172c159b2ce8989f758ce"
     end
   end
 
